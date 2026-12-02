@@ -2,31 +2,30 @@
 [[Lina 2025]]
 ==🟢LLM’s on the edge:
 
-Pros: Better latency privacy and dependant from cloud
+- Pros: Better latency privacy and dependant from cloud
 
-Cons: limited computing and memory resources.
+- Cons: limited computing and memory resources.
 
   
-LLM inference has been studied more on server rather than edge.
+- LLM inference has been studied more on server rather than edge.
 
-Edge research concentrates on ==🟢model quantization,load or platform== ([[Adaptation to the Edge]].
+- Edge research concentrates on ==🟢model quantization,load or platform== ([[Adaptation to the Edge]].
 
 
-The researcher uses NVIDIA Jetson(AGX Orin and Orin Nano) and two inference engines llama.cpp and vLLM 
+- The researcher uses NVIDIA Jetson(AGX Orin and Orin Nano) and two inference engines llama.cpp and vLLM 
 
-Results show that vLLM provides ==🟢better performance in most configurations== ( as load and concurrency increases) but ==🟢uses more CPU and Memory.
+- Results show that vLLM provides ==🟢better performance in most configurations== ( as load and concurrency increases) but ==🟢uses more CPU and Memory.
 
-Llama.cpp is==🟢 lighter and has better sharing properties.
+- Llama.cpp is==🟢 lighter and has better sharing properties.
 
-Result can be similarly observed on both archetichtures
+- Result can be similarly observed on both archetichtures
 
-Therefore there is a ==tradeoff between performance and resource usage when choosing an inference environment==.
+- Therefore there is a ==tradeoff between performance and resource usage when choosing an inference environment==.
 
-In a multi-user Edge context, how do different inference engines perform in terms of user-perceived performance and resource utilization under different workload types?
+- In a multi-user Edge context, how do different inference engines perform in terms of user-perceived performance and resource utilization under different workload types?
 
-LLM's currently are based on [[Transformers]] architecture [[Vaswani et al 2017]] . 
+- LLM's currently are based on [[Transformers]] architecture [[Vaswani et al 2017]] . 
 
-==🟢The models in this paper uses Decoders only==
 
 
 - Chapter 1 : LLM + inferences on edge
