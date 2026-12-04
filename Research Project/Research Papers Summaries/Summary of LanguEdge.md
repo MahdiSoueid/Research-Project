@@ -1,4 +1,4 @@
-[[LanguEdge.pdf]]
+[[Lannurien et al. (2026)]]
 
 - LLM's suffers in edge due to limited resources so SLM's(Small language models ) are encouraged to be used
 

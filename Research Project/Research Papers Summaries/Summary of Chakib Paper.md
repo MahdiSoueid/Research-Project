@@ -30,7 +30,7 @@ these are the inputs available from the hardware used.
 	- The gap at compute extensive is due to the load being utilized better since it better fits the GPU archeticture
 - Q2: To what extent are the CPU/GPU gaps highlighted by the Rooflines found during the actual execution of the prefill and decode phases, and how do these gaps evolve depending on the system configurations?
 	- the prefill and decode are in the memory extensive region for the gpu since flash attention is disabled as he computation of attention is memory extensive as it requires a lot of copying from shared to global memory. Note that decode is close to the compute section
-	- for the cpu the prefill is in the memory region but the decode is in the compute section
+	- for the cpu the prefill is in the compute region but the decode is in the memory section
 	- In the decode the CPU is actually pretty close to the GPU performance mainly due to the fact that parallelism is not exploited as much at that phase it is more of a memory management part
 	- As expected cpuc-h bridges the gap between gpu and cpu while the low version makes it worse but all of those are on the level of prefill since decode is pretty similar same observation can be seen for the energy
 - Q3: Do internal and external energy measurements lead to the same relative variations and the same classification of configurations?

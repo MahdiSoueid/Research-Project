@@ -78,7 +78,7 @@ Results: [[Lina 2025]]
 	- Concurrency is set to 1  ( testing one request only) to avoid disturbance 
 	- input length is thus studied by maintaining O = 128 and varying P, while the effect of the output length is studied inversely by maintaining P = 128 and varying O.
 		-  TTFT is better in [[vLLM]] compared to  [[llama.cpp]] but is close when the [[Prefill Phase]] is small. The effect that vLLM has is shown as the input increases ( with low input vLLM's multiple process requirement result in some performance tradeoffs )
-		- Increasing output size does not have a direct relationship with performance gain /loss.
+		- Increasing output size does not have a direct relationship with performance gain /loss but affects overall latency since more output takes more time.
 		- the decode phase takes more time than the prefill phase and takes most of the execution time
 		-  both have similar results regarding gpu utilization 
 		- vLLM has a larger footprint on memory and cpu  utilization due to it using 3 processes and KV cache optimizations.
@@ -98,7 +98,7 @@ Results: [[Lina 2025]]
 	- used P128/O1024  and 4 concurrent requests using the same model with different parameter sizes and different models with close parameter size
 		- we can see similar trends between the 2 different models and what was observed before.
 		- vLLM performs better overall and the has better performance on the 1b parameter one (Llama)
-		- llama.cpp performs worse with the quantized model while vLLM has better performance and faster responses using the quantized model.
+		- llama.cpp performs worse with the quantized model compared to  vLLM has better performance and faster responses using the quantized model.
 		- vLLM uses more resources while using the quantized model and has less energy footprint
 		- llama.cpp still uses more energy per request 
 - Q5 – Generalization to another Edge platform: Are the ==trends obtained on the main platform maintained on an Edge platform with more limited resources==?
