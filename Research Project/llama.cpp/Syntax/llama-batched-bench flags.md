@@ -7,6 +7,9 @@ Info: Created with the help of LLM's and flags info taken from the llama-batched
 ---
 
 # `llama-batched-bench` Testing Flags Reference
+> [!Note] Disclaimer:
+> Created the tables for the flag with the help of LLM's and flags info taken from the llama-batched-bench --help flag
+
 
 ```bash
 ./build/bin/llama-batched-bench  -m ~/models/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf

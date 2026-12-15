@@ -15,7 +15,7 @@ cmake --build build --config Release -j
 ``` bash
 -DLLAMA_CURL=ON // Enable the `-hf` HuggingFace download path (requires libcurl)
 -DLLAMA_BUILD_SERVER=OFF // Skip building llama-server
--DGGML_CUDA=ON // enable the Nvidia GPU Backend
+-DGGML_CUDA=ON // enable the Nvidia GPU Backend or search other backends to enable
 ```
 
 **How to get models:**
