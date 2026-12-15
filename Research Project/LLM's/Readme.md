@@ -1,0 +1,1 @@
+Most of the Notes are inspired by the Stanford CME295 course 

@@ -1,1 +1,1 @@
-- [ ] add the gameOfLife to my repo 
+- [x] add the gameOfLife to my repo ✅ 2026-12-14
