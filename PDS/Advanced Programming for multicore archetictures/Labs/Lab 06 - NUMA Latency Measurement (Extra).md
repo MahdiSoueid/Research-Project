@@ -11,7 +11,7 @@ tags:
 
 # Lab 06 — NUMA Latency Measurement *(Extra)*
 
-Up: [[Parallel Computing/Advanced Programming for multicore archetictures/Readme]] | Concept: [[08 - NUMA Architecture (Extra)]]
+Up: [[PDS/Advanced Programming for multicore archetictures/Readme]] | Concept: [[08 - NUMA Architecture (Extra)]]
 
 ---
 

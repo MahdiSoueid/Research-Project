@@ -51,15 +51,23 @@ grep -E '^\{' ~/data-tests/bench_test_c.jsonl | jq -rs ' [ .[] | select(type == 
 
 
 #### Solved the issue above by making 3 runs to have more or less better quality of data and changed the style to histograms to make it more understandable.
-![[bench_test_c_3runs_styled_decode_speed_log 1.png]]
+![[bench_test_c_3runs_styled_ttft_ms 2.png]]
 
-![[bench_test_c_3runs_styled_latency_s 1.png]]
+![[bench_test_c_3runs_styled_decode_speed_log 2.png]]
 
-![[bench_test_c_3runs_styled_prefill_speed_zoomed 1.png]]
+![[bench_test_c_3runs_styled_latency_s 2.png]]
 
-![[bench_test_c_3runs_styled_tpot_ms 1.png]]
+![[bench_test_c_3runs_styled_prefill_speed_zoomed 2.png]]
 
-![[bench_test_c_3runs_styled_ttft_ms 1.png]]
+![[bench_test_c_3runs_styled_tpot_ms 2.png]]
+
+
+
+
+
+
+
+
 #### tested the effect of sharing the prompts( mainly affected TTFT and overall latency)
 
 ```bash
@@ -78,12 +86,12 @@ gpurun ./build/bin/llama-batched-bench \
   --output-format jsonl > ~/data-tests/bench_test_c.jsonl
 //Json format
 ```
-![[bench_test_c_3runs_styled_decode_speed_log 1.png]]
+![[bench_test_c_shared_styled_decode_speed_log.png]]
 
-![[bench_test_c_3runs_styled_latency_s 1.png]]
+![[bench_test_c_shared_styled_latency_s.png]]
 
-![[bench_test_c_3runs_styled_prefill_speed_zoomed 1.png]]
+![[bench_test_c_shared_styled_prefill_speed_zoomed.png]]
 
-![[bench_test_c_3runs_styled_tpot_ms 1.png]]
+![[bench_test_c_shared_styled_tpot_ms.png]]
 
-![[bench_test_c_3runs_styled_ttft_ms 1.png]]
+![[bench_test_c_shared_styled_ttft_ms.png]]

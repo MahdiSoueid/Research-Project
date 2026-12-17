@@ -10,7 +10,7 @@ tags:
 
 # Lab 04 — Global-Clock STM Runtime
 
-Up: [[Parallel Computing/Advanced Programming for multicore archetictures/Readme]] | Concept: [[06 - Transactional Memory (STM, HTM, HyTM)]]
+Up: [[PDS/Advanced Programming for multicore archetictures/Readme]] | Concept: [[06 - Transactional Memory (STM, HTM, HyTM)]]
 
 ---
 

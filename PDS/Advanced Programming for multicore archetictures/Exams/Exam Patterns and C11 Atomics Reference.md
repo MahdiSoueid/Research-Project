@@ -12,7 +12,7 @@ tags:
 
 # Exam Patterns & C11 Atomics Reference
 
-Up: [[Parallel Computing/Advanced Programming for multicore archetictures/Readme]]
+Up: [[PDS/Advanced Programming for multicore archetictures/Readme]]
 
 ---
 

@@ -16,7 +16,7 @@ tags:
 
 # 08 — NUMA Architecture *(Extra Module)*
 
-Up: [[Parallel Computing/Advanced Programming for multicore archetictures/Readme]] | Prev: [[07 - Persistent Memory (NVMM and Crash Consistency)]]  
+Up: [[PDS/Advanced Programming for multicore archetictures/Readme]] | Prev: [[07 - Persistent Memory (NVMM and Crash Consistency)]]  
 Lab: [[Lab 06 - NUMA Latency Measurement (Extra)]]
 
 > [!note] Exam Scope Notice
