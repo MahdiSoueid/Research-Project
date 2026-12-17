@@ -1,0 +1,3 @@
+- ## scheduling(latency vs throughput):
+	- Prefill priority: causes generation stalling as in it will delay current decodes which affect TPOT & TBT and stalls generation.
+	- Decode priority: causes delays for newly admitted requests.
